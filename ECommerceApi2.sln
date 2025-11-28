@@ -1,9 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.13.35828.75 d17.13
+VisualStudioVersion = 17.13.35828.75
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECommerceApi2", "ECommerceApi2.csproj", "{0F011868-24C4-450F-BD80-9043AD02E756}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "E-commerceSystem", "..\E-commerceSystem\E-commerceSystem.csproj", "{6EE339A5-7811-42FA-81C1-864092522789}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "E_Commerce.Application", "..\E_Commerce.Application\E_Commerce.Application.csproj", "{1A0344F2-4A25-45BC-B1A6-D538C2E9D6BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "E_Commerce.Domain", "..\E_Commerce.Domain\E_Commerce.Domain.csproj", "{0216240F-F63A-471F-B890-FFD1303DDC9E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "E_Commerce.Infrastructure", "..\E_Commerce.Infrastructure\E_Commerce.Infrastructure.csproj", "{8091EFDA-2B8C-41BF-A33C-223A2A4D8013}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,10 +17,22 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{0F011868-24C4-450F-BD80-9043AD02E756}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{0F011868-24C4-450F-BD80-9043AD02E756}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{0F011868-24C4-450F-BD80-9043AD02E756}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{0F011868-24C4-450F-BD80-9043AD02E756}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6EE339A5-7811-42FA-81C1-864092522789}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6EE339A5-7811-42FA-81C1-864092522789}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6EE339A5-7811-42FA-81C1-864092522789}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6EE339A5-7811-42FA-81C1-864092522789}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1A0344F2-4A25-45BC-B1A6-D538C2E9D6BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A0344F2-4A25-45BC-B1A6-D538C2E9D6BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A0344F2-4A25-45BC-B1A6-D538C2E9D6BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A0344F2-4A25-45BC-B1A6-D538C2E9D6BF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0216240F-F63A-471F-B890-FFD1303DDC9E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0216240F-F63A-471F-B890-FFD1303DDC9E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0216240F-F63A-471F-B890-FFD1303DDC9E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0216240F-F63A-471F-B890-FFD1303DDC9E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8091EFDA-2B8C-41BF-A33C-223A2A4D8013}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8091EFDA-2B8C-41BF-A33C-223A2A4D8013}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8091EFDA-2B8C-41BF-A33C-223A2A4D8013}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8091EFDA-2B8C-41BF-A33C-223A2A4D8013}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
